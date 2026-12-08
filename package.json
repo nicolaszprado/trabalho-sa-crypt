@@ -1,0 +1,20 @@
+{
+  "name": "comunicacao-segura-sa28s",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trabalho Prático 2 de SA28S: comunicação segura entre Alice e Bob",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node src/setup.js",
+    "start": "node src/server.js",
+    "alice": "node src/alice.js",
+    "bob": "node src/bob.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "5.3.0"
+  }
+}
